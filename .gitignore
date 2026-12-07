@@ -1,0 +1,27 @@
+.DS_Store
+
+# Local previews and deployment archives
+preview/
+preview-v3/
+*.zip
+
+# Internal working documents
+PROMPT.md
+SPEC.md
+case-study.html
+
+# Unused legacy scripts and assets
+assets/app.js
+assets/gallery.js
+assets/ivy-portrait.jpg
+assets/ivy-portrait-square.jpg
+assets/ivy-portrait-square-up.jpg
+assets/note-case1.jpg
+assets/note-case2.jpg
+assets/rednote-profile.jpg
+assets/rednote-profile-full.jpg
+assets/rednote-profile-wide.png
+assets/rednote-profile-banner.png
+assets/umami-dashboard.png
+assets/umami-location.png
+assets/umami-dashboard-new.png
